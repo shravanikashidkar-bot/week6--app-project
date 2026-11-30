@@ -25,6 +25,12 @@ Demo video link will be added soon.
 - Currently, the chatbot has limited predefined responses.
 - It may not understand every question.
 - Next: Improve responses and add more features.
+  
+## Future improvements
+- Add more chatbot responses.
+- Improve the accuracy of answers.
+- Make the chatbot more user-friendly.
 
+  
 ## Author
 shravanikashidkar-bot
